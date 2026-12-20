@@ -31,6 +31,7 @@ Below is a **curated list** of notable platforms and their open-source equivalen
 | **[AdButler](https://www.adbutler.com/)** | Flexible, configurable ad server popular with mid-market publishers and networks. | Starts at ~$179/month | None | ~$2M+ |
 | **[Broadstreet](https://broadstreetads.com/)** | Ad server focused on direct-sold inventory, local publishers, and client-friendly ad creation/reporting. | Starts at $299/month | None | ~$2M+ |
 | **[AdGlare](https://www.adglare.com/)** | Lightweight, modern ad server with real-time tracking and multi-format support. | Paid subscription | None (14-day free trial up to 10M requests) | ~$1M+ |
+| **[Səda Ads](https://sedaads.com/)** | Self-serve ad network for small websites and advertisers: advertisers set a daily budget and cost per click, publishers add ad slots; every campaign and site is reviewed. | Pay per click (advertisers top up a balance) | Free for publishers | Early-stage (UltraTechAI OÜ, Estonia) |
 
 ## 🔓 Open-Source Software 💻
 
